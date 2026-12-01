@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-01",
+  "pdf": "editions/2026-12-01/daily-reconcile-2026-12-01.pdf",
+  "thumb": "editions/2026-12-01/page-1.png",
+  "pages": 2,
+  "headline": "EBS Adaptive Volumes bill for data stored; gp3a cuts up to 50%",
+  "deck": "AWS launched them on November 30 with multi-AZ volumes and TRIM for every volume type. Existing volumes convert without downtime.",
+  "inside": [
+   "DoorDash cuts LLM search grounding costs 98% by caching retrieval outside the model",
+   "RabbitMQ 4.4.1 closes a management login hole",
+   "Anthropic pauses new frontier model releases",
+   "Kueue 0.21.0 final drops v1beta1"
+  ]
+ },
+ {
   "date": "2026-11-30",
   "pdf": "editions/2026-11-30/daily-reconcile-2026-11-30.pdf",
   "thumb": "editions/2026-11-30/page-1.png",

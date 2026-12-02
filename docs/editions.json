@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-02",
+  "pdf": "editions/2026-12-02/daily-reconcile-2026-12-02.pdf",
+  "thumb": "editions/2026-12-02/page-1.png",
+  "pages": 2,
+  "headline": "Amazon's Ergo: open weights, 1.1 trillion parameters, $1 in and $3 out",
+  "deck": "Announced at re:Invent on December 1, the coding model has 55B active parameters and a 1M-token context.",
+  "inside": [
+   "Same CPU use, 0.33% or 99.63% pressure: PSI shows what utilization hides",
+   "EKS previews SPIFFE identities for agents and workloads",
+   "OpenFGA 1.23.0 stops timeouts granting access",
+   "Argo CD 3.6.4 now skips resources outside resource.selectors"
+  ]
+ },
+ {
   "date": "2026-12-01",
   "pdf": "editions/2026-12-01/daily-reconcile-2026-12-01.pdf",
   "thumb": "editions/2026-12-01/page-1.png",

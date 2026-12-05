@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-05",
+  "pdf": "editions/2026-12-05/daily-reconcile-2026-12-05.pdf",
+  "thumb": "editions/2026-12-05/page-1.png",
+  "pages": 2,
+  "headline": "CRI-O drops support for container-level restore: check every node",
+  "deck": "The maintainers say the integration cannot keep untrusted checkpoints away from CRIU. Taking checkpoints stays supported.",
+  "inside": [
+   "Qwen4-35B-A3B: 1M tokens of context under Apache 2.0, and 2,660 tokens a second on one H200",
+   "Nova could attach another project's volume after a failed rebuild",
+   "TeamCity flaw lets attackers replace build agents",
+   "MiniMax M4 costs $0.80 in and $3.10 out; weights to follow"
+  ]
+ },
+ {
   "date": "2026-12-03",
   "pdf": "editions/2026-12-03/daily-reconcile-2026-12-03.pdf",
   "thumb": "editions/2026-12-03/page-1.png",

@@ -65,13 +65,18 @@ def parse_post(text):
     body = []
     for ln in lines[1:]:                                    # line 0 is the paper's own dateline
         s = ln.strip()
-        if not s or s.startswith("#"):
+        words = s.split()
+        if not words or all(w.startswith("#") for w in words):    # the closing hashtag line
             continue
+        # Tags inside the text are LinkedIn's; in an email "#Istio" is just Istio.
+        s = re.sub(r"(?<![\w#])#([A-Za-z][A-Za-z0-9]*)", r"\1", s)
         if s.startswith("→"):
             out["also"].append(s.lstrip("→ ").strip())
         elif re.match(r"^(kubectl|helm) tip:", s, re.I):
             out["tip"], _, out["tip_code"] = (p.strip() for p in s.partition(":"))
-        elif s.lower().startswith("also in today"):
+        elif s.lower().startswith("also in today") or out["tip"]:
+            # After the tip comes the question to LinkedIn readers, which asks for comments the
+            # email has nowhere to put; folded into the lead it would read as part of the story.
             continue
         else:
             for pat in drop:

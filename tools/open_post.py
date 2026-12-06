@@ -39,8 +39,19 @@ Two edits are made to the text on the way:
     is a text post with no PDF attached; left in, it points at something that is not there.
   - "Curated and summarised with Claude." is dropped, because the owner does not want it on
     LinkedIn. The paper still says who wrote it, on page two and on the site.
-  - the edition link is appended, because the post otherwise describes a paper the reader has
-    no way to reach.
+  - the link to the day's published PDF is added, because the post otherwise describes a paper
+    the reader has no way to reach. It is the edition's own address rather than the front page,
+    which by tomorrow shows a different paper. It goes above the hashtags, not after them: hashtags are the post's last
+    line by convention, and a link trailing them reads like an afterthought.
+
+Hashtags in the text are kept to the first five distinct ones; a repeat or a sixth goes back
+to being a plain word. The closing hashtag line is tidied too, and loses any tag the text has
+already used. The prompt asks for five chosen for the day - the series tag,
+two specific to the stories, two broad - because hashtags are how a post reaches people who
+follow a topic but not the page, and the same five every morning reach the same people. What
+the model writes is kept, but a tag with punctuation in it (which LinkedIn cuts short at the
+punctuation) is repaired, a repeat is dropped, the series tag is put first, and anything past five
+is cut, since more than that reads as spam to people and to the feed alike.
 
 The post is already written to be public - step 6 of the prompt forbids links, PR numbers and
 repository names - but it is checked once more before a tab opens, with the same guard the
@@ -63,6 +74,9 @@ COMPOSER = "https://www.linkedin.com/feed/?shareActive=true&text="
 # LinkedIn. The prompt no longer asks for either, so these are a second line of defence for a
 # day when the model writes one anyway.
 DROP = (r"\s*Curated and summarised with Claude\.?", r"\s*Swipe through the PDF below\.?")
+SERIES_TAG = "#TheDailyReconcile"
+MAX_TAGS = 5
+FALLBACK_TAGS = ("#Kubernetes", "#CloudNative")    # for a day the model writes no hashtag line
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHROME_BIN = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
@@ -214,6 +228,81 @@ def reveal_front_page(day):
     return ""
 
 
+TAG = re.compile(r"(?<![\w#])#([A-Za-z][A-Za-z0-9]*)")
+MAX_INLINE = 5
+
+
+def is_tag_line(line):
+    """True for a line made of hashtags and nothing else: the closing line, not a body line
+    that merely starts with a tagged name."""
+    words = line.split()
+    return bool(words) and all(w.startswith("#") for w in words)
+
+
+def tidy_inline(body):
+    """Keeps the first MAX_INLINE distinct tags in the text and turns the rest back into words.
+
+    A repeat, or a sixth tag, is not wrong enough to stop the post, but it is the point at
+    which a paragraph starts to read like a keyword list. Returns the text and the tags kept.
+    """
+    kept = []
+
+    def one(m):
+        tag = "#" + m.group(1)
+        if tag.lower() in (k.lower() for k in kept) or len(kept) >= MAX_INLINE:
+            return m.group(1)
+        kept.append(tag)
+        return tag
+
+    return TAG.sub(one, body), kept
+
+
+def tidy_tags(line, used=()):
+    """Returns the closing hashtag line: series tag first, no repeats, nothing already used in
+    the text, at most MAX_TAGS."""
+    tags, seen = [], {u.lower() for u in used}
+    for word in [SERIES_TAG] + line.split():
+        tag = "#" + re.sub(r"[^A-Za-z0-9]", "", word)
+        if len(tag) < 3 or tag[1].isdigit() or tag.lower() in seen:
+            continue
+        seen.add(tag.lower())
+        tags.append(tag)
+    for tag in FALLBACK_TAGS:                        # a closing line of the series tag alone
+        if len(tags) < 3 and tag.lower() not in seen:
+            seen.add(tag.lower())
+            tags.append(tag)
+    return " ".join(tags[:MAX_TAGS])
+
+
+def edition_url(day):
+    """The day's own published PDF, falling back to the site's front page.
+
+    The front page always shows the newest edition, so a post that links there points at a
+    different paper by the next morning. The PDF's address never changes. It is used only
+    when publish_site.py has actually put the file in docs/, which happens earlier in the
+    same morning run; if it is not there, the front page is still better than a dead link.
+    """
+    base = site_url()
+    if not base:
+        return ""
+    rel = f"editions/{day}/daily-reconcile-{day}.pdf"
+    if os.path.exists(os.path.join(ROOT, "docs", rel)):
+        return f"{base}/{rel}"
+    return f"{base}/"
+
+
+def finish(text, link):
+    """Puts the link above the hashtag line and tidies that line, which is always the last."""
+    lines = text.rstrip().splitlines()
+    tag_line = ""
+    if lines and is_tag_line(lines[-1]):
+        tag_line = lines.pop().strip()
+    body, used = tidy_inline("\n".join(lines).rstrip())
+    if link:
+        body += f"\n\n{link}"
+    return f"{body}\n\n{tidy_tags(tag_line, used)}"
+
+
 def keep_link(post_path, day, url):
     """Leaves the composer link somewhere clickable. Returns what to say about where."""
     spare = os.path.join(os.path.dirname(os.path.abspath(post_path)), f"post-url-{day}.txt")
@@ -238,9 +327,8 @@ def main():
     for pattern in DROP:
         text = re.sub(pattern, "", text)
     text = text.strip()
-    base = site_url()
-    if base:
-        text += f"\n\nRead today's edition: {base}/"
+    url = edition_url(day)
+    text = finish(text, f"Read today's edition: {url}" if url else "")
 
     hit = guard(text, [conf("NEWSROOM_PRIVATE_ORG"), conf("OWNER_FIRSTNAME"), "personal edition"])
     if hit:

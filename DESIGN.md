@@ -66,6 +66,23 @@ sudo pmset repeat wakeorpoweron MTWRFSU 06:45:00
   own name. `tools/linkedin_post.py` remains, and works, for anyone who does hold API access; it
   stays dormant unless `LINKEDIN_TOKEN_FILE` is set, so it costs nothing to leave in place.
 
+- **The post is written for the feed, not only for followers.** Hashtags are how a post reaches
+  people who follow a topic but not the page, and for its first fifty editions every post closed
+  with the same broad four or five (#Kubernetes, #CloudNative, #PlatformEngineering ...), reaching
+  the same audience every day. Now the last line is five tags chosen for the day: #TheDailyReconcile
+  first, so the editions collect under one tag; two naming what the lead and the strongest brief
+  are about (#Istio, #vLLM, #PostQuantum), which is where readers who care about that story are;
+  and two broad tags that match. Five is the ceiling, because more reads as spam to people and to
+  the feed alike. Tags also go in the text itself, on the first mention of the project a line is
+  about ("#Istio 1.32.1 fixes ..."), up to five more: a tag inside a sentence is read as a word
+  as well as a link, so it carries the topic without padding the end, and the closing line is
+  then left for tags the text does not already use. Only one-word names are tagged inline,
+  because "#ArgoCD" in the middle of a sentence reads worse than "Argo CD", and the email strips
+  the # back off. The lead's first sentence is kept to 140 characters, because LinkedIn shows about
+  200 before "see more", and the post ends with a question to readers, because comments carry a
+  post further than anything else in it. `open_post.py` repairs the tag line rather than trusting
+  it, and puts the link to the day's PDF above the hashtags, not after them.
+
 - **The newsletter composes a draft, it does not send.** `NEWSLETTER_STATUS` defaults to
   `draft`, for the same reason LinkedIn is published by hand: a stranger's inbox deserves a
   person in the loop more than a Page does, not less. Set it to `about_to_send` once the shape

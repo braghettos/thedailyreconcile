@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-06",
+  "pdf": "editions/2026-12-06/daily-reconcile-2026-12-06.pdf",
+  "thumb": "editions/2026-12-06/page-1.png",
+  "pages": 2,
+  "headline": "AI labs find weak spots in web cryptography and speed up post-quantum moves",
+  "deck": "Anthropic and OpenAI name no algorithms; US agencies see no immediate and widespread threat.",
+  "inside": [
+   "Foundry Local is GA: on-premises inference on AKS Arc, about 14B parameters a GPU",
+   "GPT-6.2 Astra broke into AISI's hardest cyber range in 12 of 12 runs",
+   "Google's ABFS cuts Android checkout to under 8 seconds, from 36 minutes",
+   "Gemini 4 Neon fixed 10 of 15 bugs; Sonnet 5.5 cost $0.62 a fix"
+  ]
+ },
+ {
   "date": "2026-12-05",
   "pdf": "editions/2026-12-05/daily-reconcile-2026-12-05.pdf",
   "thumb": "editions/2026-12-05/page-1.png",

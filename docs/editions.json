@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-07",
+  "pdf": "editions/2026-12-07/daily-reconcile-2026-12-07.pdf",
+  "thumb": "editions/2026-12-07/page-1.png",
+  "pages": 2,
+  "headline": "Helm 4.3.3 and 3.22.2 fix seven chart and repository flaws",
+  "deck": "The one High-rated flaw lets a hostile repository poison Helm 4's chart cache; registry passwords now go to one host only.",
+  "inside": [
+   "Datadog open-sources PG Proxy, the pooler behind 600,000 Postgres connections",
+   "SGLang 1.0 locks admin endpoints behind a new key",
+   "Chrome sets March 15, 2027 to stop trusting P-256 CA keys",
+   "Open weights trail the leaders by 3 to 6 months"
+  ]
+ },
+ {
   "date": "2026-12-06",
   "pdf": "editions/2026-12-06/daily-reconcile-2026-12-06.pdf",
   "thumb": "editions/2026-12-06/page-1.png",

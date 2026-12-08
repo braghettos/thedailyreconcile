@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-08",
+  "pdf": "editions/2026-12-08/daily-reconcile-2026-12-08.pdf",
+  "thumb": "editions/2026-12-08/page-1.png",
+  "pages": 2,
+  "headline": "Calico flaw lets anyone who can create a pod take over its node",
+  "deck": "CVE-2026-129109, rated 9.4, abuses the FlexVolume driver the Tigera Operator puts on every Linux node; Pod Security “restricted” blocks it, “baseline” does not.",
+  "inside": [
+   "llm-d 1.1.0 moves every component together and jumps to vLLM 0.34",
+   "HashiCorp curbs releases after CI breach",
+   "ECK 3.6.0 fixes a password leak",
+   "Cohere opens Transcribe 2"
+  ]
+ },
+ {
   "date": "2026-12-07",
   "pdf": "editions/2026-12-07/daily-reconcile-2026-12-07.pdf",
   "thumb": "editions/2026-12-07/page-1.png",

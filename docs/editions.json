@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-09",
+  "pdf": "editions/2026-12-09/daily-reconcile-2026-12-09.pdf",
+  "thumb": "editions/2026-12-09/page-1.png",
+  "pages": 2,
+  "headline": "Kubernetes 1.37.4, 1.36.8 and 1.35.12 close two control-plane holes",
+  "deck": "CVE-2026-124275 lets CRD authors run code as kube-apiserver; CVE-2026-126533 lets anyone who can create objects leak the garbage collector's all-powerful token.",
+  "inside": [
+   "vLLM 0.35.0 moves to Python 3.14 as at least 18 advisories go public",
+   "Cluster API 1.15 halves controller memory",
+   "Ray 2.61 turns token auth on by default",
+   "Kueue can wait for Karpenter nodes"
+  ]
+ },
+ {
   "date": "2026-12-08",
   "pdf": "editions/2026-12-08/daily-reconcile-2026-12-08.pdf",
   "thumb": "editions/2026-12-08/page-1.png",

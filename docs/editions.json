@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-10",
+  "pdf": "editions/2026-12-10/daily-reconcile-2026-12-10.pdf",
+  "thumb": "editions/2026-12-10/page-1.png",
+  "pages": 2,
+  "headline": "GitLab 19.6.3 fixes 30 flaws; one let merge requests reach protected secrets",
+  "deck": "CVE-2026-109113 (CVSS 8.5) let an authenticated user run code in merge request pipelines with the secrets and runners kept for protected branches. GitLab.com is already patched.",
+  "inside": [
+   "Hugging Face now hosts OCI images next to models, and pushes only the changed chunks",
+   "An AI agent sent 69 exploit requests to the live hex.pm",
+   "Ironic's /v1/lookup returned agent tokens to unauthenticated clients",
+   "KServe 0.22's first candidate adds SGLang"
+  ]
+ },
+ {
   "date": "2026-12-09",
   "pdf": "editions/2026-12-09/daily-reconcile-2026-12-09.pdf",
   "thumb": "editions/2026-12-09/page-1.png",

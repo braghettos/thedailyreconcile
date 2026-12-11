@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-11",
+  "pdf": "editions/2026-12-11/daily-reconcile-2026-12-11.pdf",
+  "thumb": "editions/2026-12-11/page-1.png",
+  "pages": 2,
+  "headline": "Portainer 2.45.5 closes a root takeover reachable from GitOps",
+  "deck": "GHSA-4hp9-chvp-3rxc (CVSS 9.4) lets a standard user, or anyone who can push to a GitOps stack's repository, run code as root inside the Portainer server. It is one of nine advisories published December 10.",
+  "inside": [
+   "LinkedIn runs Kubernetes on 500,000 bare-metal servers, one 5% zone at a time",
+   "cert-manager 1.22 beta defaults to P-384 keys",
+   "Kueue 0.21.1 closes a KueueViz bypass",
+   "Mistral exposed other projects' workflows"
+  ]
+ },
+ {
   "date": "2026-12-10",
   "pdf": "editions/2026-12-10/daily-reconcile-2026-12-10.pdf",
   "thumb": "editions/2026-12-10/page-1.png",

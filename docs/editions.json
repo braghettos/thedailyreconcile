@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-12",
+  "pdf": "editions/2026-12-12/daily-reconcile-2026-12-12.pdf",
+  "thumb": "editions/2026-12-12/page-1.png",
+  "pages": 2,
+  "headline": "Two Linux kernel flaws open a way out of containers: patch every node",
+  "deck": "CVE-2026-143204 and CVE-2026-143466 (CVSS 7.8) need no user namespace, and a root exploit for Ubuntu 26.04 is public. Debian has fixed kernels; Ubuntu's tracker still lists its own as vulnerable.",
+  "inside": [
+   "GPT-6.3 Astra keeps its price at $8 in and $40 out, and is served 25% faster",
+   "OpenShift: edit rights in one project can lead to cluster-admin",
+   "orjson: code-execution flaws, no patch",
+   "Prometheus 3.17.0 is final and strips two alert labels"
+  ]
+ },
+ {
   "date": "2026-12-11",
   "pdf": "editions/2026-12-11/daily-reconcile-2026-12-11.pdf",
   "thumb": "editions/2026-12-11/page-1.png",

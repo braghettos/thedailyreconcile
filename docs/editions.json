@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-13",
+  "pdf": "editions/2026-12-13/daily-reconcile-2026-12-13.pdf",
+  "thumb": "editions/2026-12-13/page-1.png",
+  "pages": 2,
+  "headline": "GKE: cluster update rights can unlock any service account in a project",
+  "deck": "GCP-2026-097, published December 11 and rated High, has fixed versions for 1.34 to 1.37. Upgrading alone does not close it: the missing check is opt-in.",
+  "inside": [
+   "Cloudflare opens Infire, its Rust inference engine, and stops using it for new models",
+   "Kargo: four 10.0 flaws expose the controller",
+   "DragonflyDB: code execution without a login",
+   "Grafana opens models for dashboards and agent checks"
+  ]
+ },
+ {
   "date": "2026-12-12",
   "pdf": "editions/2026-12-12/daily-reconcile-2026-12-12.pdf",
   "thumb": "editions/2026-12-12/page-1.png",

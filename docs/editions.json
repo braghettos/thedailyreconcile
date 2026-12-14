@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-14",
+  "pdf": "editions/2026-12-14/daily-reconcile-2026-12-14.pdf",
+  "thumb": "editions/2026-12-14/page-1.png",
+  "pages": 2,
+  "headline": "Envoy Gateway 1.10.1 closes 11 security holes that have no advisory yet",
+  "deck": "The December 9 patches, also in 1.9.5, block SSRF to cloud metadata and stop one Gateway from reading another's TLS keys. A new default can turn some requests into 503s.",
+  "inside": [
+   "Ai2 pretrained its next Olmo on 3,072 TPU chips in 17.8 days",
+   "GitLab pages tell AI agents to install glab, in text people can't see",
+   "pgAdmin 4 9.20 fixes 14 flaws; with Kerberos, a username was enough",
+   "Quarkus: two 9.1 flaws let requests skip HTTP security"
+  ]
+ },
+ {
   "date": "2026-12-13",
   "pdf": "editions/2026-12-13/daily-reconcile-2026-12-13.pdf",
   "thumb": "editions/2026-12-13/page-1.png",

@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-15",
+  "pdf": "editions/2026-12-15/daily-reconcile-2026-12-15.pdf",
+  "thumb": "editions/2026-12-15/page-1.png",
+  "pages": 2,
+  "headline": "Longhorn 1.13.1 fixes two data-loss bugs, one that deleted snapshots on upgrade",
+  "deck": "Out December 15, it also drops an iSCSI rule from the default NetworkPolicy and leaves old V2 linked-clone volumes fit only to detach or delete.",
+  "inside": [
+   "Buoyant calls Kinference GA; its README still says alpha",
+   "Kubernetes 1.38 is due Wednesday: check swap and kubectl scripts",
+   "CircleCI's MCP server let network neighbours run pipelines",
+   "Gatekeeper 3.24 turns audit export on by default"
+  ]
+ },
+ {
   "date": "2026-12-14",
   "pdf": "editions/2026-12-14/daily-reconcile-2026-12-14.pdf",
   "thumb": "editions/2026-12-14/page-1.png",

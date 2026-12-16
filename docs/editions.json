@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-16",
+  "pdf": "editions/2026-12-16/daily-reconcile-2026-12-16.pdf",
+  "thumb": "editions/2026-12-16/page-1.png",
+  "pages": 2,
+  "headline": "Argo CD patches two 9.9 flaws that run commands on the repo-server",
+  "deck": "Versions 3.6.7, 3.5.13 and 3.4.19, out December 15, also fix a stored XSS in the status badge. One route needs only push access to a tracked repository.",
+  "inside": [
+   "DeepSeek V4.1-Flash-1214 ships under MIT at $0.15 per million input tokens",
+   "Backstage 1.58.0 is final and ignores catalog clusters outside trustedLocations",
+   "Keycloak 26.8.3 fixes an account takeover through broker login",
+   "GitLab 19.6.4 is a critical fix for its bundled ExifTool"
+  ]
+ },
+ {
   "date": "2026-12-15",
   "pdf": "editions/2026-12-15/daily-reconcile-2026-12-15.pdf",
   "thumb": "editions/2026-12-15/page-1.png",

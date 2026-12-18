@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-18",
+  "pdf": "editions/2026-12-18/daily-reconcile-2026-12-18.pdf",
+  "thumb": "editions/2026-12-18/page-1.png",
+  "pages": 2,
+  "headline": "Kubernetes 1.38 is out: pod-level resources go GA, and the API turns stricter on IP addresses",
+  "deck": "The December 16 release carries 69 enhancements. Before upgrading, drop locked feature gates, check IP and CIDR values in your manifests, and read the swap change.",
+  "inside": [
+   "Mistral 5 Flash and Nano undercut Mistral Large 4 at $0.21 and $0.105 per million input tokens",
+   "Istio 1.32.2 closes an 8.6 istiod flaw",
+   "Manila flaw can export a host's root file system",
+   "cert-manager 1.22.0 is final: ECDSA certificates now ask for signing only"
+  ]
+ },
+ {
   "date": "2026-12-16",
   "pdf": "editions/2026-12-16/daily-reconcile-2026-12-16.pdf",
   "thumb": "editions/2026-12-16/page-1.png",

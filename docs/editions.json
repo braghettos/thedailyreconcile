@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-19",
+  "pdf": "editions/2026-12-19/daily-reconcile-2026-12-19.pdf",
+  "thumb": "editions/2026-12-19/page-1.png",
+  "pages": 2,
+  "headline": "Cluster API Provider Azure: three critical flaws leak Azure credentials across namespaces",
+  "deck": "Four AzureClusterIdentity bugs, rated up to 9.9, hit management clusters running CAPZ. Fixes shipped December 18; read 1.29.0's urgent notes first.",
+  "inside": [
+   "Gemini Helium replaces Hydrogen at $1.50 in and $7.50 out per million tokens",
+   "DirtyWrap: a kTLS kernel flaw reachable from containers, no fix yet",
+   "Gateway API external auth can enable request smuggling",
+   "Istio's post-quantum plan: drop P-256 by January"
+  ]
+ },
+ {
   "date": "2026-12-18",
   "pdf": "editions/2026-12-18/daily-reconcile-2026-12-18.pdf",
   "thumb": "editions/2026-12-18/page-1.png",

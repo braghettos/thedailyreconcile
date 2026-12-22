@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-22",
+  "pdf": "editions/2026-12-22/daily-reconcile-2026-12-22.pdf",
+  "thumb": "editions/2026-12-22/page-1.png",
+  "pages": 2,
+  "headline": "runc fixes a volume race that lets a container read and write host files",
+  "deck": "CVE-2026-151720 affects Podman and CRI-O setups that use tmpcopyup. Docker and containerd do not use it; runc 1.3 and older get no patch.",
+  "inside": [
+   "Claude Opus 5.6 arrives at $4 in and $20 out, half the list price of GPT-6.3 Astra",
+   "Traefik patches three High flaws, one an auth bypass",
+   "Argo Workflows 4.1.8 and 4.0.17 close four holes",
+   "Kernel TLS exploit is public; Ubuntu 24.04 still listed vulnerable"
+  ]
+ },
+ {
   "date": "2026-12-21",
   "pdf": "editions/2026-12-21/daily-reconcile-2026-12-21.pdf",
   "thumb": "editions/2026-12-21/page-1.png",

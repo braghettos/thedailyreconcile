@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-24",
+  "pdf": "editions/2026-12-24/daily-reconcile-2026-12-24.pdf",
+  "thumb": "editions/2026-12-24/page-1.png",
+  "pages": 2,
+  "headline": "Grafana fixes a critical flaw that could let a Viewer run code on the server",
+  "deck": "CVE-2026-142621 is rated 9.2 and sits in SQL expressions, on by default since 13.1. Six release branches have a patch.",
+  "inside": [
+   "llm-d lost half its pods and still answered 91.5% of requests, up from 33.8%",
+   "Forgejo zero-day exposed CI secrets; 15.0.15 and 17.0.5 fix it",
+   "containerd now limits where an image pull can be redirected",
+   "NVIDIA Dynamo has a 9.8 flaw that needs no login"
+  ]
+ },
+ {
   "date": "2026-12-22",
   "pdf": "editions/2026-12-22/daily-reconcile-2026-12-22.pdf",
   "thumb": "editions/2026-12-22/page-1.png",

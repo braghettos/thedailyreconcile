@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-25",
+  "pdf": "editions/2026-12-25/daily-reconcile-2026-12-25.pdf",
+  "thumb": "editions/2026-12-25/page-1.png",
+  "pages": 2,
+  "headline": "Karpenter 1.16.0 can reboot drifted nodes instead of replacing them",
+  "deck": "Out December 24, it lists six breaking changes, two of them in how DRA devices are matched to offerings.",
+  "inside": [
+   "llm-d on TPUs: a three-tier KV cache cuts median first-token time by up to 91.4% at 256k tokens",
+   "Docker Engine flaw leaks registry credentials through DNS",
+   "Reflection’s Beam 2.0 Base is 839B parameters, but only for approved companies",
+   "OpenFrogNano-4B: Apache 2.0 coder at 61.33% on SWE-bench Verified"
+  ]
+ },
+ {
   "date": "2026-12-24",
   "pdf": "editions/2026-12-24/daily-reconcile-2026-12-24.pdf",
   "thumb": "editions/2026-12-24/page-1.png",

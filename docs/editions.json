@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-26",
+  "pdf": "editions/2026-12-26/daily-reconcile-2026-12-26.pdf",
+  "thumb": "editions/2026-12-26/page-1.png",
+  "pages": 2,
+  "headline": "vLLM 0.36.0 refuses to start when expert balancing meets LoRA",
+  "deck": "Out December 25 with 1,055 commits, it speeds up quantised models and rejects several setups at startup.",
+  "inside": [
+   "Headlamp 0.47.0 stops giving new Helm installs cluster-admin",
+   "A backdoor sat in Debian’s anacron and shipped in Ubuntu 26.10",
+   "Proxmox VE: console access can become root on the host",
+   "SPIRE 1.17.0 signs with P-384 by default"
+  ]
+ },
+ {
   "date": "2026-12-25",
   "pdf": "editions/2026-12-25/daily-reconcile-2026-12-25.pdf",
   "thumb": "editions/2026-12-25/page-1.png",

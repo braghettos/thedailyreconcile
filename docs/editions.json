@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-27",
+  "pdf": "editions/2026-12-27/daily-reconcile-2026-12-27.pdf",
+  "thumb": "editions/2026-12-27/page-1.png",
+  "pages": 2,
+  "headline": "Talos Linux 1.15 holds back every pod if a system volume isn’t ready",
+  "deck": "Out December 23, it runs virtual machines without Kubernetes and changes defaults to check before you upgrade.",
+  "inside": [
+   "Netflix serves 300 models on one platform, at a million requests a second",
+   "Logz.io customers should assume their logs were read",
+   "MongoDB Ops Manager lets outsiders reset the owner’s password",
+   "Keycloak 26.8.4 fixes 18 more CVEs"
+  ]
+ },
+ {
   "date": "2026-12-26",
   "pdf": "editions/2026-12-26/daily-reconcile-2026-12-26.pdf",
   "thumb": "editions/2026-12-26/page-1.png",

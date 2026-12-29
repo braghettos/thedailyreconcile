@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-29",
+  "pdf": "editions/2026-12-29/daily-reconcile-2026-12-29.pdf",
+  "thumb": "editions/2026-12-29/page-1.png",
+  "pages": 2,
+  "headline": "Ansible Galaxy breached: check everything pulled since December 7",
+  "deck": "No tampered collection has been found so far, but the reviewers say this is “not an all-clear”.",
+  "inside": [
+   "Uber overloads its own live services 2,000 times a month to prove failover works",
+   "BunkerBuster slips past Linux firewalls over IPv6",
+   "ActiveMQ’s WebSocket port lets attackers run code",
+   "OpenSSH 10.7 tightens Kerberos logins"
+  ]
+ },
+ {
   "date": "2026-12-27",
   "pdf": "editions/2026-12-27/daily-reconcile-2026-12-27.pdf",
   "thumb": "editions/2026-12-27/page-1.png",

@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-30",
+  "pdf": "editions/2026-12-30/daily-reconcile-2026-12-30.pdf",
+  "thumb": "editions/2026-12-30/page-1.png",
+  "pages": 2,
+  "headline": "Kargo: anyone who can edit a Stage could run commands on the controller",
+  "deck": "Five flaws, four of them critical. The fixes shipped on December 18, but the reason was only published on December 28.",
+  "inside": [
+   "Kubernetes 1.38 handles 60% more Pod writes a second, with no change to etcd",
+   "ConfusedTCP crashes Linux servers remotely",
+   "glibc bug gives local users root, and postgres images are exposed",
+   "UI-TARS tool servers: exploited, and no fix on npm"
+  ]
+ },
+ {
   "date": "2026-12-29",
   "pdf": "editions/2026-12-29/daily-reconcile-2026-12-29.pdf",
   "thumb": "editions/2026-12-29/page-1.png",

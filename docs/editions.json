@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-31",
+  "pdf": "editions/2026-12-31/daily-reconcile-2026-12-31.pdf",
+  "thumb": "editions/2026-12-31/page-1.png",
+  "pages": 2,
+  "headline": "P-256 and Ed25519 get one more year",
+  "deck": "Both are deprecated now and disallowed after December 31, 2027. Nobody has shown a public break, so plan the move and don’t rush it.",
+  "inside": [
+   "With read-only tools, an AI agent found Kubernetes faults three times faster than with kubectl",
+   "A 14-year-old kernel bug can leak a node’s memory",
+   "kro 0.11.0 can pin an instance to an older graph",
+   "OpenTofu 1.13.14 stops symlinks from leaking local files"
+  ]
+ },
+ {
   "date": "2026-12-30",
   "pdf": "editions/2026-12-30/daily-reconcile-2026-12-30.pdf",
   "thumb": "editions/2026-12-30/page-1.png",

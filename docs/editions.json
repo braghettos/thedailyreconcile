@@ -1,5 +1,19 @@
 [
  {
+  "date": "2027-01-02",
+  "pdf": "editions/2027-01-02/daily-reconcile-2027-01-02.pdf",
+  "thumb": "editions/2027-01-02/page-1.png",
+  "pages": 2,
+  "headline": "Nuclei’s signing key leaked: update now",
+  "deck": "Version 3.12.0 stops trusting the old key. ProjectDiscovery says its own red-team agents caused the leak on January 1.",
+  "inside": [
+   "Gemini 3.8 and 3.6 Flash now cost twice as much",
+   "kubectl drain can report its progress",
+   "Mooncrack probes AI gateways for cloud keys",
+   "rsyslog fixes five flaws"
+  ]
+ },
+ {
   "date": "2026-12-31",
   "pdf": "editions/2026-12-31/daily-reconcile-2026-12-31.pdf",
   "thumb": "editions/2026-12-31/page-1.png",
